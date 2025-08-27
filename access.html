@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" href="images/icon.png">
+    <title>BaseCafe</title>
+</head>
+
+<body>
+	<header>
+		<nav class="header-nav">
+			<div class="container">
+			  <h1 class="logo"><a href="index.html">BaseCafe</a></h1>
+			  <ul>
+				<li><a href="about.html">ABOUT</a></li>
+				<li><a href="menu.html">MENU</a></li>
+				<li><a href="#access">ACCESS</a></li>
+			  </ul>
+			</div>
+		  </nav>
+			</header>
+
+			<main>
+				<div class="container">
+				  <h2>ACCESS</h2>
+				  
+				  <section class="access-info">
+					<h3>店舗情報</h3>
+					<ul>
+					  <li>
+						<div class="access-item">
+						  <img src="images/map.png" alt="住所アイコン" class="access-icon">
+						  <span>住所：東京都渋谷区〇〇 1-2-3</span>
+						</div>
+					  </li>
+					  <li>
+						<div class="access-item">
+						  <img src="images/time.png" alt="営業時間アイコン" class="access-icon">
+						  <span>営業時間：11:00 - 20:00</span>
+						</div>
+					  </li>
+					  <li>
+						<div class="access-item">
+						  <img src="images/close.png" alt="定休日アイコン" class="access-icon">
+						  <span>定休日：毎週水曜日</span>
+						</div>
+					  </li>
+					  <li>
+						<div class="access-item">
+						  <img src="images/phone.png" alt="電話番号アイコン" class="access-icon">
+						  <span>電話番号：03-xxxx-xxxx</span>
+						</div>
+					  </li>
+					  <li>
+						<div class="access-item">
+						  <img src="images/mail.png" alt="メールアイコン" class="access-icon">
+						  <span>E-mail：info@basecafe.com</span>
+						</div>
+					  </li>
+					</ul>
+				  </section>				  </section>				  
+				  
+				  <section class="access-map">
+					<h3>地図</h3>
+					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.777098491295!2d139.70275521525828!3d35.65939768020138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b56f87455c1%3A0x6b40e72c8f85f5e2!2z44CSMTA1LTAwNTMg5p2x5Lya5L-d5qGG77yR5rKz5p2x5Lya5L-d77yW5Y-45bGA5b-X77yY5rKz5p2x5L-d77yW!5e0!3m2!1sja!2sjp!4v1678229871147!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+				  </section>
+				  
+				  <section class="access-directions">
+					<h3>最寄駅からのアクセス</h3>
+					<ul>
+					  <li>〇〇駅から徒歩5分</li>
+					  <li>〇〇駅から徒歩10分</li>
+					</ul>
+					<p>
+					  ※詳しい道順は、〇〇駅**〇〇口**を出て、**〇〇通り**をまっすぐ進んでください。
+					</p>
+				  </section>
+			
+				</div>
+			  </main>
+
+			  <footer>
+				<div class="container">
+				  <div class="sns-links">
+					  <a href="https://www.instagram.com/your-cafe-account" target="_blank" class="sns-icon">
+						<img src="images/insta.png" alt="Instagram">
+					  </a>
+					  <a href="https://twitter.com/your-cafe-account" target="_blank" class="sns-icon">
+						<img src="images/twitter.png" alt="X (Twitter)">
+					  </a>
+					</div>	<p id="copyright">&copy; 2025 BaseCafe. All Rights Reserved.</p> </div>
+			  </footer>
+			  <script>
+				// 現在の年を取得
+				const currentYear = new Date().getFullYear();
+				
+				// id "copyright" の要素を取得
+				const copyrightElement = document.getElementById("copyright");
+				
+				// 要素のテキスト内容を更新
+				copyrightElement.textContent = `© ${currentYear} BaseCafe. All Rights Reserved.`;
+			  </script>
+			  
+</body>
+</html>

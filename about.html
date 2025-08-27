@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" href="images/icon.png">
+    <title>BaseCafe</title>
+</head>
+
+<body>
+	
+	<header>
+		<nav class="header-nav">
+			<div class="container">
+			  <h1 class="logo"><a href="index.html">BaseCafe</a></h1>
+			  <ul>
+				<li><a href="#about">ABOUT</a></li>
+				<li><a href="menu.html">MENU</a></li>
+				<li><a href="access.html">ACCESS</a></li>
+			  </ul>
+			</div>
+		  </nav>
+			</header>
+	
+			<section id="about" class="section">
+				<div class="container">
+				  <h2>ABOUT</h2>
+				  <div class="about-content">
+					<div class="text-area">
+					  <h3>コンセプト</h3>
+					  <p>日々の喧騒から離れ、自分だけの時間を過ごしたいあなたへ。<br>
+					  静かに時間が流れる「BaseCafe」は、心と体をリセットする隠れ家のようなカフェです。</p>
+					</div>
+					<div class="about-image-wrapper">
+					  <img src="images/about.jpg" alt="コンセプトイメージ">
+					</div>
+				  </div>
+				</div>
+			  </section>
+			  
+			  <section id="designer-note" class="section">
+				<div class="container">
+				  
+				  <div class="about-content reverse">
+					<div class="text-area">
+					  <h3>こだわり</h3>
+					  <p>当店のこだわりは、なんと言っても「手仕事」です。オーナー自らが厳選したスペシャルティコーヒー豆を抽出しています。</p>
+					</div>
+					<div class="about-image-wrapper">
+					  <img src="images/shop.jpg" alt="こだわりのイメージ">
+					</div>
+				  </div>
+				</div>
+			  </section>
+	  <section id="designer-note" class="section">
+		<div class="container">
+		  <h2><img src="images/pen.png" alt="">DESIGNER'S NOTE</h2>
+		  <div class="note-content">
+			<h3>このサイトに込めた思い</h3>
+			<p>
+			  このデモサイトは、10代後半から30代前半の女性をターゲットに、「居心地の良さ」を感じてもらうことを目指しました。<br>
+			  メニューやギャラリーでは、写真を大きく、かつ美しく見せることに注力しました。これにより、カフェの魅力を視覚的に強く訴えかけ、ユーザーの「行ってみたい」という気持ちを刺激するような構成を心がけました。
+			</p>
+			<p>
+			  <br>
+			  【配色】<br>
+			  このサイトでは、ターゲットである10代後半〜30代前半の男女が「居心地が良い」と感じるよう、温かみのあるアースカラーを基調としました。<br>
+			  全体のトーンを統一することで、カフェの持つ「穏やかで、飾らない美しさ」を表現しました。
+			  <br><br>
+			  【レイアウト】<br>
+			  カフェの持つ「ゆったりとした空気感」を表現しつつ、ユーザーが直感的に情報を得られるよう、シンプルな構成を心がけました。<br>
+
+			</p>
+		  </div>
+		</div>
+	  </section>
+	
+	  <footer>
+		<div class="container">
+		  <div class="sns-links">
+			  <a href="https://www.instagram.com/your-cafe-account" target="_blank" class="sns-icon">
+				<img src="images/insta.png" alt="Instagram">
+			  </a>
+			  <a href="https://twitter.com/your-cafe-account" target="_blank" class="sns-icon">
+				<img src="images/twitter.png" alt="X (Twitter)">
+			  </a>
+			</div>	<p id="copyright">&copy; 2025 BaseCafe. All Rights Reserved.</p> </div>
+	  </footer>
+	  <script>
+		// 現在の年を取得
+		const currentYear = new Date().getFullYear();
+		
+		// id "copyright" の要素を取得
+		const copyrightElement = document.getElementById("copyright");
+		
+		// 要素のテキスト内容を更新
+		copyrightElement.textContent = `© ${currentYear} BaseCafe. All Rights Reserved.`;
+	  </script>
+					  
+	</body>
+	</html>
